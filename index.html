@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+
+    <div id="myDiv"></div>
+
+
+
+
+
+    <script src="assest/reactDev.js" crossorigin></script>
+    <script src="assest/reactDomDev.js" crossorigin></script>
+    <!-- <script src="assest/reactBabel.js"></script> -->
+
+    <!-- <script type="text/babel">
+        ReactDOM.render(<h1>Hello world</h1>,document.getElementById("myDiv"))
+    </script> -->
+
+    <script>
+      let element = React.createElement('h1',{className:"hello"},"hello to the World")
+      ReactDOM.render(element,document.getElementById("myDiv"))
+    </script>
+  </body>
+</html>
